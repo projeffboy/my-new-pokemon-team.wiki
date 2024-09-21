@@ -25,7 +25,7 @@ Still a work in progress. Generated with ReacTree.
 * learnset: all of the moves a Pokemon can learn, either through leveling up, inheriting, TM/HM, move tutor, etc.
 
 ## VS Code Debugging
-`.vscode/launch.json`:
+`.vscode/launch.json`, where `5173` is the port of the development website:
 ```json
 {
   // Use IntelliSense to learn about possible attributes.
