@@ -1,10 +1,12 @@
 ## Site Tags
-React, Vite, TS, MobX, JS Prettier styleguide, ES6 and beyond syntax, single-page application, responsive web design
+React, Vite, TS, MobX, JS Prettier styleguide, ES6+ syntax, single-page application, responsive web design
 
 ## Directory Info
+
 ```
 ├── src
-    ├── data: data about pokemon, abilities, items, etc.
+    ├── components/: React components. Subfolders are for nested components. For example, `footer/` contains all the components that would be found in footer.
+    ├── data/: data about pokemon, abilities, items, etc.
     └── store.js: contains all the state
 ```
 
