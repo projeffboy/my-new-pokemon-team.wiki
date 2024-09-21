@@ -11,6 +11,7 @@ React, Vite, TS, MobX, JS Prettier styleguide, ES6+ syntax, single-page applicat
 
 ## React Component Hierarchy Tree
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/3711fcf7-5750-4858-8c9c-ee8594bbafc6">
+Still a work in progress. Generated with ReacTree.
 
 ## State
 `src/state.js` contains all of the state:
