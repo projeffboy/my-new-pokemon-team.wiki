@@ -2,10 +2,9 @@
 React, Vite, TS, MobX, JS Prettier styleguide, ES6+ syntax, single-page application, responsive web design
 
 ## Directory Info
-
 ```
 ├── src
-    ├── components/: React components. Subfolders are for nested components. For example, `footer/` contains all the components that would be found in footer.
+    ├── components/: React components. Subfolders are for nested components. For example, `footer/` contains all the components that would be found in footer. However, a component that is used in multiple components should be put a `common/` in the appropriate location.
     ├── data/: data about pokemon, abilities, items, etc.
     └── store.js: contains all the state
 ```
