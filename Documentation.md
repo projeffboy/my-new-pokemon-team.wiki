@@ -23,3 +23,23 @@ Still a work in progress. Generated with ReacTree.
 
 ## Pokemon-related Terminology
 * learnset: all of the moves a Pokemon can learn, either through leveling up, inheriting, TM/HM, move tutor, etc.
+
+## VS Code Debugging
+`.vscode/launch.json`:
+```json
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "msedge",
+      "request": "launch",
+      "name": "Launch Edge against localhost",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}
+```
